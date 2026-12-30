@@ -1,6 +1,6 @@
 # Privacy Policy for AnyAccent
 
-*Last updated: 21 September 2026*
+*Last updated: 30 December 2026*
 
 This policy explains what AnyAccent records, why, how long we keep it, and what you can ask
 us to do about it. It is written to be read, not to be survived.
@@ -65,6 +65,20 @@ your name, your email, your Apple ID, your phone number, or your device's advert
 identifier, and it is not linked to any account, because **AnyAccent has no accounts**. Delete
 the app and the ID is gone for good.
 
+### When you invite a friend — *from version 2.0*
+
+If you open the invite page or enter a friend's code, the app makes up a second random ID and
+keeps it in your iPhone's keychain, so that a code or a gift works once for each person. This
+one stays when you delete the app. We store it with your code, how many friends have come with
+it, and which gifts were opened. We never show you or your friends who the others are. Email
+us and we delete it.
+
+### When you write to us in the app — *from version 2.0*
+
+"Give Feedback" sends us what you type, the face and the topics you tapped, the accent you are
+learning and whether you have Premium, together with your installation ID. We keep it for as
+long as recordings. Please do not put anything private in it.
+
 ### When you report a wrong result
 
 If you use the report button on a practice screen, we store the reason you picked, the
@@ -89,12 +103,14 @@ recordings. We do not use advertising identifiers (IDFA),
 we do not track you across other apps or websites, and there are no advertising networks in
 this app. Earlier versions had no analytics of any kind.
 
-### When there is no connection — *from version 1.7*
+### When there is no connection — *versions 1.7 to 1.11*
 
-If the app cannot reach our server, it can still give you a rough estimate of a take using
-the speech recognition built into your iPhone by **Apple**. That audio is processed by Apple
-under Apple's own privacy terms, not sent to us, and the estimate is clearly marked as
-offline. It is not the AnyAccent coach and can be well off.
+In these versions, if the app cannot reach our server, it can still give you a rough estimate
+of a take using the speech recognition built into your iPhone by **Apple**. That audio is
+processed by Apple under Apple's own privacy terms, not sent to us, and the estimate is clearly
+marked as offline. From version 2.0 the app no longer does this and does not ask for speech
+recognition: practice needs a connection, and a recording made while there is none stays on
+your phone until it can be scored.
 
 ### Where you found the app — *from version 1.7*
 
@@ -165,13 +181,15 @@ report button on the practice screen — those reports are the main way the mode
 
 ## 6. Your choices and your rights
 
-From version 1.7, inside the app under **Settings › Your recordings**:
+From version 1.7, inside the app under **Settings › Your recordings** (in newer versions **Profile › Recording
+and Sound**):
 
 * **"Don't use mine to improve AnyAccent"** — we still record and score as normal, because
   that is how the app works, but your takes are excluded from the work of improving the
   model. This is your right to object under Article 21 GDPR, and it takes one tap.
 * **"Delete my recordings"** — erases every recording we hold from your device, along with
   its scores and the request records that mention it. It is immediate and cannot be undone.
+  Your invitations stay, so that the code you have sent to friends goes on working.
   You do not have to contact us or explain why.
 
 **On any version**, writing to **yadubhati19@gmail.com** gets you the same things: a copy of
